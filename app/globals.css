@@ -1,0 +1,436 @@
+:root {
+  --navy: #082239;
+  --teal: #13a89e;
+  --hero-teal: #12a89d;
+  --lime: #f7ff54;
+  --white: #fff;
+  --content: 44rem;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--navy);
+  color: var(--white);
+  line-height: 1.75;
+}
+
+h1, h2, p, dl, dd {
+  margin: 0;
+}
+
+button, input {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.hero {
+  background: linear-gradient(var(--hero-teal) 87.65%, var(--navy) 87.65%);
+}
+
+.hero-inner {
+  position: relative;
+  width: min(100%, 62rem);
+  margin-inline: auto;
+}
+
+.hero-art {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-rsvp {
+  position: absolute;
+  inset-block-start: clamp(0.7rem, 4.6vw, 2.85rem);
+  inset-inline-start: clamp(0.95rem, 4.4vw, 2.85rem);
+  min-height: 2.75rem;
+  display: inline-grid;
+  place-items: center;
+  padding: 0.2rem 1rem;
+  border: 1px solid var(--navy);
+  border-radius: 999px;
+  color: var(--navy);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hero-rsvp:hover {
+  background: var(--navy);
+  color: var(--white);
+  outline-color: var(--navy);
+}
+
+.invitation {
+  padding: clamp(2.25rem, 7.2vw, 5rem) 1.4rem clamp(3rem, 10vw, 7.5rem);
+}
+
+.invitation-inner {
+  max-width: var(--content);
+  margin-inline: auto;
+  font-size: clamp(1.07rem, 2.7vw, 1.8rem);
+  line-height: 1.95;
+  text-align: center;
+}
+
+mark {
+  padding: 0.04em 0.2em;
+  background: var(--lime);
+  color: var(--navy);
+  white-space: nowrap;
+}
+
+.invitation hr {
+  margin: clamp(1.8rem, 6vw, 4rem) 0;
+  border: 0;
+  border-top: 1px solid #71869a;
+}
+
+.invitation-highlight {
+  color: var(--lime);
+}
+
+.signature {
+  display: flex;
+  align-items: center;
+  margin-block-start: clamp(2.5rem, 8vw, 6.75rem);
+  text-align: start;
+}
+
+.signature-portrait {
+  position: relative;
+  z-index: 1;
+  width: clamp(6.125rem, 15vw, 9.5rem);
+  height: auto;
+  flex: 0 0 auto;
+  border-radius: 50%;
+}
+
+.signature-copy {
+  margin-inline-start: -1rem;
+  font-size: clamp(0.9rem, 2.15vw, 1.5rem);
+  line-height: 1.55;
+}
+
+.signature-name, .signature-role {
+  width: fit-content;
+  padding: 0.3rem 1.55rem 0.3rem 0.9rem;
+  background: #087b73;
+}
+
+.signature-name {
+  min-width: 47%;
+  padding-block-start: 0.65rem;
+}
+
+.signature-role {
+  padding-block-end: 0.65rem;
+}
+
+.schedule {
+  padding: clamp(2.2rem, 7vw, 6rem) 1.4rem;
+  background: var(--teal);
+  color: var(--navy);
+}
+
+.schedule-inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.6rem, 5vw, 4rem);
+  max-width: 52rem;
+  margin-inline: auto;
+}
+
+.schedule h2 {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: clamp(1.4rem, 2.8vw, 1.9rem);
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.schedule dl {
+  display: grid;
+  gap: 1.35rem;
+  font-size: clamp(1rem, 2.2vw, 1.4rem);
+}
+
+.schedule-row {
+  display: grid;
+  grid-template-columns: minmax(8em, max-content) minmax(0, 1fr);
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.schedule dt {
+  font-weight: 900;
+}
+
+.rsvp-section {
+  padding: clamp(2.5rem, 7vw, 5.5rem) 1.4rem;
+}
+
+.rsvp-panel {
+  max-width: var(--content);
+  margin-inline: auto;
+  padding: clamp(1.3rem, 5vw, 2.75rem);
+  border: 1px solid #3d5669;
+  border-radius: 1.35rem;
+  background: #102c44;
+}
+
+.rsvp-panel h2 {
+  margin-block-end: 1.4rem;
+  color: var(--lime);
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  line-height: 1.35;
+}
+
+.rsvp-form, .rsvp-name {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.rsvp-form {
+  gap: 1.15rem;
+}
+
+.rsvp-name label, .rsvp-choices legend {
+  font-weight: 700;
+}
+
+.rsvp-name input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid #8197a8;
+  border-radius: 0.65rem;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.rsvp-choices {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.rsvp-choices legend {
+  padding: 0;
+  margin-block-end: 0.45rem;
+}
+
+.rsvp-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.rsvp-option {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 3rem;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #8197a8;
+  border-radius: 0.65rem;
+  cursor: pointer;
+}
+
+.rsvp-option:has(:checked) {
+  border-color: var(--lime);
+  background: #21414a;
+}
+
+.rsvp-option input {
+  flex: 0 0 auto;
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--lime);
+}
+
+.rsvp-submit {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.5rem 0.9rem;
+  border: 0;
+  border-radius: 0.65rem;
+  background: var(--lime);
+  color: var(--navy);
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.rsvp-submit:hover {
+  background: #e5f049;
+}
+
+.rsvp-submit:focus-visible {
+  outline-color: var(--lime);
+}
+
+.rsvp-submit:disabled {
+  cursor: wait;
+  opacity: 0.75;
+}
+
+.rsvp-status {
+  color: #b6ffde;
+}
+
+.rsvp-status:empty {
+  margin-block-start: -1.15rem;
+}
+
+.rsvp-error {
+  color: #ffb5ad;
+}
+
+.venue {
+  padding: clamp(2.75rem, 8vw, 5.5rem) 1.4rem;
+  background: var(--white);
+  color: var(--navy);
+}
+
+.venue-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(1rem, 5vw, 3rem);
+  max-width: var(--content);
+  margin-inline: auto;
+}
+
+.venue-map {
+  width: 100%;
+  height: auto;
+}
+
+.venue-copy {
+  display: grid;
+  gap: 1.25rem;
+  justify-items: start;
+}
+
+.venue-copy h2 {
+  font-size: clamp(1.25rem, 2.6vw, 1.65rem);
+  font-weight: 700;
+}
+
+.venue-copy address {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-style: normal;
+}
+
+.contact {
+  display: inline-flex;
+  flex-wrap: wrap;
+  column-gap: 0.75rem;
+  padding: 0.55rem 0.85rem;
+  background: var(--teal);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.contact:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 37rem) {
+  .hero {
+    background: var(--navy);
+  }
+
+  .hero-rsvp {
+    position: static;
+    display: grid;
+    width: max-content;
+    margin: 0.65rem auto 0;
+    border-color: var(--lime);
+    color: var(--lime);
+  }
+
+  .signature {
+    --portrait-size: clamp(5.75rem, 17vw, 6.125rem);
+  }
+
+  .signature-portrait {
+    width: var(--portrait-size);
+  }
+
+  .signature-copy {
+    display: grid;
+    min-block-size: calc(var(--portrait-size) - 0.4rem);
+    line-height: 1.3;
+  }
+
+  .signature-name, .signature-role {
+    align-content: center;
+    padding-block: 0.25rem;
+  }
+
+  .schedule-inner {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .schedule h2 {
+    writing-mode: horizontal-tb;
+    transform: none;
+  }
+
+  .schedule-row {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .venue-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .venue-map {
+    grid-row: 2;
+    width: min(100%, 14rem);
+    justify-self: center;
+  }
+}
+
+@media (max-width: 22rem) {
+  .rsvp-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
