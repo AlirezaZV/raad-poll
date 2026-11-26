@@ -1,27 +1,11 @@
 import Image from "next/image";
+import InvitationHero from "./invitation-hero";
 import RsvpForm from "./rsvp-form";
 
 export default function InvitationPage() {
   return (
     <main>
-      <header className="hero">
-        <div className="hero-inner">
-          <h1 className="visually-hidden">قصه‌ی من در شهر</h1>
-          <p className="visually-hidden">
-            روایت‌هایی از تجربه زیستن با معلولیت در جامعه
-          </p>
-          <Image
-            className="hero-art"
-            src="/invitation/hero.webp"
-            alt="تصویرسازی رویداد رعد با حضور افراد دارای معلولیت"
-            width={1080}
-            height={928}
-            preload
-            unoptimized
-          />
-          <a className="hero-rsvp" href="#rsvp">اعلام حضور</a>
-        </div>
-      </header>
+      <InvitationHero />
 
       <section className="invitation" aria-label="دعوت‌نامه">
         <div className="invitation-inner">

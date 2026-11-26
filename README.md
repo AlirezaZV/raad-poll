@@ -4,7 +4,7 @@ A Persian, right-to-left Next.js invitation based on `1.psd`. Guests enter their
 
 ## Run locally
 
-With MongoDB running locally on port `27017`, run these commands from the project directory.
+With Node.js 20.19 or later and MongoDB running locally on port `27017`, run these commands from the project directory.
 
 ```sh
 npm ci
@@ -29,7 +29,7 @@ On the server, pass the public address of the invitation to this command.
 npm run results:link -- https://your-site.example
 ```
 
-The command creates a results link in the same MongoDB database and prints the full URL. Running it again for that database returns the same key. Anyone with the full link can see guest names, answers, and totals. The page reads the latest data when opened or refreshed. Use the site's HTTPS address for a shared link.
+The command creates a results link in the same MongoDB database and prints the full URL. Running it again for that database returns the same key. Anyone with the full link can see guest names, answers, and totals, and download them as Excel or PDF. Each download reads the latest data. Use the site's HTTPS address for a shared link.
 
 ## Storage and hosting
 
