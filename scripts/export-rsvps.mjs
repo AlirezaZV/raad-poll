@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import nextEnv from "@next/env";
-import { createRsvpClient, getRsvpCollection } from "../lib/rsvp-database.mjs";
+import { createRsvpClient, listRsvps } from "../lib/rsvp-database.mjs";
 
 nextEnv.loadEnvConfig(process.cwd());
 
@@ -15,10 +15,7 @@ const output = resolve(process.argv[2] || ".data/rsvps.csv");
 const client = createRsvpClient();
 
 try {
-  const responses = await getRsvpCollection(client)
-    .find({}, { projection: { name: 1, answer: 1, updatedAt: 1 } })
-    .sort({ updatedAt: 1, _id: 1 })
-    .toArray();
+  const responses = await listRsvps(client);
   const lines = responses.map(({ name, answer, updatedAt }) =>
     [name, answer, updatedAt.toISOString()].map(csvCell).join(","),
   );

@@ -7,7 +7,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "export:rsvps": "node scripts/export-rsvps.mjs"
+    "export:rsvps": "node scripts/export-rsvps.mjs",
+    "results:link": "node scripts/results-link.mjs"
   },
   "dependencies": {
     "@next/env": "16.4.6",
