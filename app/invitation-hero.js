@@ -15,9 +15,11 @@ export default function InvitationHero() {
   return (
     <header className="hero">
       <div className="hero-inner">
-        <h1 className="visually-hidden">قصه‌ی من در شهر</h1>
-        <p className="visually-hidden">روایت‌هایی از تجربه زیستن با معلولیت در جامعه</p>
         <div className="hero-stage">
+          <div className="hero-heading">
+            <h1>قصه‌ای متفاوت از تفاوت ها</h1>
+            <p>روایت‌هایی از تجربه‌ی زیستن با معلولیت در جامعه</p>
+          </div>
           <Image
             className="hero-art"
             src="/invitation/hero.webp"

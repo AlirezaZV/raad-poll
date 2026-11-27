@@ -13,9 +13,8 @@ const nian = localFont({
 });
 
 export const metadata = {
-  title: "قصه‌ی من در شهر | دعوت‌نامه‌ی رعد",
-  description:
-    "دعوت‌نامه و اعلام حضور در رویداد «قصه‌ی من در شهر» مجتمع آموزشی نیکوکاری رعد.",
+  title: "قصه‌ای متفاوت از تفاوت ها | دعوت‌نامه‌ی رعد",
+  description: "روایت‌هایی از تجربه‌ی زیستن با معلولیت در جامعه",
 };
 
 export default function RootLayout({ children }) {

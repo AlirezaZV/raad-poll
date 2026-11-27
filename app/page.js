@@ -15,24 +15,14 @@ export default function InvitationPage() {
             نیکوکاری رعد میزبان حضور ارزشمندتان باشیم.
           </p>
           <hr />
-          <p className="invitation-highlight">
+          <p>
             در این روز، پیش از آغاز همایش، فرصتی فراهم شده است تا از نزدیک با
             فعالیت‌های مجتمع آموزشی نیکوکاری رعد، آثار و محصولات افراد دارای
             معلولیت و فعالیت‌های انجمن‌های همراه آشنا شوید.
           </p>
           <div className="signature">
-            <Image
-              className="signature-portrait"
-              src="/invitation/portrait.webp"
-              alt=""
-              width={164}
-              height={164}
-              unoptimized
-            />
-            <div className="signature-copy">
-              <p className="signature-name">با احترام<br />علی خالویی</p>
-              <p className="signature-role">مدیرعامل مجتمع آموزشی نیکوکاری رعد</p>
-            </div>
+            <p>با احترام<br />علی خالویی</p>
+            <p>مدیرعامل مجتمع آموزشی نیکوکاری رعد</p>
           </div>
         </div>
       </section>
@@ -50,7 +40,14 @@ export default function InvitationPage() {
             </div>
             <div className="schedule-row">
               <dt>ساعت ۱۶ تا ۱۸</dt>
-              <dd>همایش گرامیداشت روز جهانی افراد دارای معلولیت</dd>
+              <dd>
+                <ul>
+                  <li>قرائت پیام سازمان ملل به مناسبت روز جهانی افراد داری معلولیت</li>
+                  <li>قصه رعد ؛ منصور ضابطیان</li>
+                  <li>از رعد تا تاسیس شرکت؛ پریسا ابولفضلی</li>
+                  <li>کنسرت شب خاطره‌ها؛ نیما رئیسی</li>
+                </ul>
+              </dd>
             </div>
           </dl>
         </div>
@@ -65,14 +62,21 @@ export default function InvitationPage() {
 
       <section className="venue" aria-labelledby="venue-heading">
         <div className="venue-inner">
-          <Image
-            className="venue-map"
-            src="/invitation/venue-map.webp"
-            alt="نقشه‌ی محل برگزاری رویداد، نزدیک تقاطع هرمزگان و سیزدهم"
-            width={310}
-            height={310}
-            unoptimized
-          />
+          <a
+            className="venue-map-link"
+            href="https://nshn.ir/d8sbv24hOx44m5"
+            target="_blank"
+            rel="noopener"
+          >
+            <Image
+              className="venue-map"
+              src="/invitation/venue-map.webp"
+              alt="باز کردن نقشهٔ محل برگزاری در نشان"
+              width={725}
+              height={732}
+              unoptimized
+            />
+          </a>
           <div className="venue-copy">
             <h2 id="venue-heading">مشتاق دیدار شما هستیم</h2>
             <address>
