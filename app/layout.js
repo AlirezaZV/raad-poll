@@ -14,7 +14,7 @@ const nian = localFont({
 
 export const metadata = {
   title: "قصه‌ای متفاوت از تفاوت ها | دعوت‌نامه‌ی رعد",
-  description: "روایت‌هایی از تجربه‌ی زیستن با معلولیت در جامعه",
+  description: "میزبان این برنامه کارآموزان و افراد دارای معلولیت خواهند بود.",
 };
 
 export default function RootLayout({ children }) {

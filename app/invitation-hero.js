@@ -18,7 +18,7 @@ export default function InvitationHero() {
         <div className="hero-stage">
           <div className="hero-heading">
             <h1>قصه‌ای متفاوت از تفاوت ها</h1>
-            <p>روایت‌هایی از تجربه‌ی زیستن با معلولیت در جامعه</p>
+            <p>میزبان این برنامه کارآموزان و افراد دارای معلولیت خواهند بود.</p>
           </div>
           <Image
             className="hero-art"

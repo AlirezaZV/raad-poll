@@ -11,6 +11,11 @@
   box-sizing: border-box;
 }
 
+* {
+  /* Nian has a narrow space glyph, especially in regular and black weights. */
+  word-spacing: 0.2em;
+}
+
 html {
   scroll-behavior: smooth;
 }
